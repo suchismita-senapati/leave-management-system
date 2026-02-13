@@ -81,7 +81,7 @@ if (isset($_POST['register'])) {
         button {
             width: 100%;
             padding: 12px;
-            background: #27ae60;
+            background: #2980b9;
             color: white;
             border: none;
             border-radius: 5px;
@@ -90,7 +90,7 @@ if (isset($_POST['register'])) {
         }
         
         button:hover {
-            background: #1e8449;
+            background: #1f5f8b;
         }
         
         .success {

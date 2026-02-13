@@ -51,7 +51,7 @@ while ($row = mysqli_fetch_assoc($result)) {
         }
         
         .navbar {
-            background: <?php echo $role == 'manager' ? '#e74c3c' : '#2980b9'; ?>;
+            background: <?php echo $role == 'manager' ? '#09183dba' : '#2980b9'; ?>;
             color: white;
             padding: 15px 30px;
             display: flex;

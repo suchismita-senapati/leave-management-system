@@ -80,7 +80,7 @@ $pending_requests = mysqli_query($conn, $pending_sql);
         }
         
         .navbar {
-            background: #e74c3c;
+            background: #09183dba;
             color: white;
             padding: 15px 30px;
             display: flex;
